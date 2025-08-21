@@ -1,0 +1,14 @@
+C:\Users\Usuário\OneDrive\VScode\entrevista2\bin\Debug\net8.0\entrevista2.exe
+C:\Users\Usuário\OneDrive\VScode\entrevista2\bin\Debug\net8.0\entrevista2.deps.json
+C:\Users\Usuário\OneDrive\VScode\entrevista2\bin\Debug\net8.0\entrevista2.runtimeconfig.json
+C:\Users\Usuário\OneDrive\VScode\entrevista2\bin\Debug\net8.0\entrevista2.dll
+C:\Users\Usuário\OneDrive\VScode\entrevista2\bin\Debug\net8.0\entrevista2.pdb
+C:\Users\Usuário\OneDrive\VScode\entrevista2\obj\Debug\net8.0\entrevista2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Usuário\OneDrive\VScode\entrevista2\obj\Debug\net8.0\entrevista2.AssemblyInfoInputs.cache
+C:\Users\Usuário\OneDrive\VScode\entrevista2\obj\Debug\net8.0\entrevista2.AssemblyInfo.cs
+C:\Users\Usuário\OneDrive\VScode\entrevista2\obj\Debug\net8.0\entrevista2.csproj.CoreCompileInputs.cache
+C:\Users\Usuário\OneDrive\VScode\entrevista2\obj\Debug\net8.0\entrevista2.dll
+C:\Users\Usuário\OneDrive\VScode\entrevista2\obj\Debug\net8.0\refint\entrevista2.dll
+C:\Users\Usuário\OneDrive\VScode\entrevista2\obj\Debug\net8.0\entrevista2.pdb
+C:\Users\Usuário\OneDrive\VScode\entrevista2\obj\Debug\net8.0\entrevista2.genruntimeconfig.cache
+C:\Users\Usuário\OneDrive\VScode\entrevista2\obj\Debug\net8.0\ref\entrevista2.dll
